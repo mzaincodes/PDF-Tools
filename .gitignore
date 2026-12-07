@@ -22,6 +22,8 @@ jspm_packages/
 # ---------------------------------------------------------------
 # Environment & secrets  (never commit these)
 # ---------------------------------------------------------------
+.env
+.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -92,6 +94,7 @@ desktop.ini
 *.swp
 *.swo
 *~
+.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 
